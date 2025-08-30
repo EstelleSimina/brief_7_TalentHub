@@ -1,0 +1,14 @@
+// import { Request, Response } from "express";
+import { Controller } from "../libs/Controller";
+import { annonces } from "../data/data";
+
+export class AnnoncesController extends Controller {
+    // constructor(request: Request, response: Response) {
+    //     super(request, response);
+    // }
+
+    getAllAnnonces() {
+        console.log(annonces)
+        this.response.render("pages/browse");
+    }
+}
