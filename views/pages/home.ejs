@@ -13,7 +13,7 @@
                         <p>Publiez, éditez ou supprimez vos offres en toute simplicité.</p>
                     </div>
                 </div>
-                <a href="" class="btn-primary">Découvrez les offres</a>
+                <a href="/offers" class="btn-primary">Découvrez les offres</a>
             </div>
     </section>
 
@@ -21,7 +21,21 @@
         <div class="section-header">
             <h2 class="section-title">Les dernières annonces</h2>
         </div>
+        <div class="annonces">
+            <% for(let i = Math.max(0, annonces.length - 3); i < annonces.length; i++) { %><div class="card">
+                    <h3><%= annonces[i].titre %></h3>
+                    <p><%= annonces[i].description.substring(0, 150) %>...</p>
+                    <div class="tags">
+                        <p><%= annonces[i].tags %></p>
+                    </div>
+                </div>
+            <% } %>
+        </div>
     </section>
+
+    <div class="get-announces">
+        <a href="/offers" class="btn-secondary">Consulter toutes les annonces</a>
+    </div>
 
 </main>
 <%- include('../partials/footer') %>

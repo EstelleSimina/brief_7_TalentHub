@@ -166,6 +166,33 @@ a{
     text-align: start;
 }
 
+.get-announces {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+    padding-right: 2rem;
+}
+
+.btn-secondary {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    background-color: var(--primary-65); 
+    color: var(--white); 
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn-secondary:hover {
+    background-color: var( --secondary-65);
+    color: var(--black); 
+    transform: translateY(-2px);
+}
+
+
 /* Browse */
 .annonces {
     padding: 60px 24px;
