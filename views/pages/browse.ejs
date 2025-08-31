@@ -5,7 +5,16 @@
     <section>
         <div>
             <h2>Les missions disponibles</h2>
-            <!-- utiliser un forEach pour répartir les missions dispo sur la page -->
+             <ul>
+                <% annonces.forEach(annonce => { %>
+                    <li>
+                        <h2><%= annonce.titre %></h2>
+                        <p><%= annonce.description %></p>
+                        <p><strong>Type :</strong> <%= annonce.type %></p>
+                        <p><strong>Date :</strong> <%= annonce.date %></p>
+                    </li>
+                <% }) %>
+            </ul>
         </div>
     </section>
 </main>
