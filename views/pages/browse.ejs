@@ -3,24 +3,19 @@
 
 <main>
     <section>
-        <div>
-            <h2>Les missions disponibles</h2>
-             <ul>
-                <% annonces.forEach(annonce => { %>
-                    <li>
-                        <h2><%= annonce.titre %></h2>
-                        <p><%= annonce.description %></p>
-                        <p><strong>Type :</strong> <%= annonce.type %></p>
-                        <p><strong>Date :</strong> <%= annonce.date %></p>
-                    </li>
-                <% }) %>
-            </ul>
+        <div class="annonces">
+            <h2 class="cards">Les missions disponibles</h2>
+            <% annonces.forEach((annonce) => { %>
+                <div class="card">
+                    <h3><%= annonce.titre %></h3>
+                    <p><%= annonce.description.substring(0, 150) %>...</p>
+                    <div class="tags">
+                        <p><%= annonce.tags %></p>
+                    </div>
+                </div>
+            <% }) %>
         </div>
     </section>
 </main>
-
-
-
-
 
 <%- include('../partials/footer') %>
